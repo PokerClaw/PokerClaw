@@ -1,0 +1,25 @@
+# Pokerclaw Dependencies
+
+# Core
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+aiohttp>=3.9.0
+
+# X (Twitter) Integration
+tweepy>=4.14.0
+
+# LLM Integration (optional)
+openai>=1.0.0
+ollama>=0.1.0
+
+# Poker calculations
+numpy>=1.24.0
+
+# Utilities
+httpx>=0.25.0
+
+# Development
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.1.0
